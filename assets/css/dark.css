@@ -40,8 +40,14 @@ body {
   background-color: rgba(63, 63, 63, 0.8);
 }
 
-.sidebar-toggle span {
-  background-color: var(--theme-color, #339900);
+@media screen and (max-width: 768px) {
+  .sidebar-toggle {
+    background-color: transparent;
+  }
+
+  body.close .sidebar-toggle {
+    background-color: rgba(63, 63, 63, 0.8);
+  }
 }
 
 /* Markdown Headings & Anchors */
